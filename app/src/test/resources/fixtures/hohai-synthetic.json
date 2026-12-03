@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "source": "hohai-academic-timetable-dom",
+  "semester": "2026-2027-1",
+  "statistics": {
+    "excludedRemarkRows": 1,
+    "excludedSimplifiedBlocks": 1,
+    "excludedCrossBandMirrors": 1,
+    "emptyCourseCells": 28,
+    "multiCourseCells": 1,
+    "candidateBlocks": 8,
+    "recognizedCourses": 7,
+    "completeCourses": 5,
+    "missingLocation": 1,
+    "missingWeeks": 1,
+    "unrecognizedItems": 0
+  },
+  "diagnostics": [
+    {
+      "code": "CROSS_BAND_EXACT_MIRROR",
+      "weekday": 4,
+      "majorSection": 4
+    }
+  ],
+  "courses": [
+    {
+      "courseName": "水资源基础",
+      "teacher": "林老师",
+      "building": "【教学楼甲】",
+      "classroom": "甲103",
+      "weekday": 1,
+      "startPeriod": 1,
+      "endPeriod": 2,
+      "periods": [
+        1,
+        2
+      ],
+      "teachingWeeks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weekType": "ALL",
+      "weekRanges": [
+        {
+          "startWeek": 1,
+          "endWeek": 4,
+          "weekType": "ALL"
+        }
+      ],
+      "rawWeekText": "1-4(每周)[1-2节]",
+      "rawText": "水资源基础\n林老师\n1-4(每周)[1-2节]\n【教学楼甲】\n甲103",
+      "warnings": []
+    },
+    {
+      "courseName": "河流地貌",
+      "teacher": "赵老师",
+      "building": "【教学楼乙】",
+      "classroom": "乙303",
+      "weekday": 2,
+      "startPeriod": 1,
+      "endPeriod": 2,
+      "periods": [
+        1,
+        2
+      ],
+      "teachingWeeks": [
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "weekType": "UNKNOWN",
+      "weekRanges": [
+        {
+          "startWeek": 3,
+          "endWeek": 4,
+          "weekType": "UNKNOWN"
+        },
+        {
+          "startWeek": 6,
+          "endWeek": 8,
+          "weekType": "UNKNOWN"
+        }
+      ],
+      "rawWeekText": "3-4,6-8(周)[1-2节]",
+      "rawText": "河流地貌\n赵老师\n3-4,6-8(周)[1-2节]\n【教学楼乙】\n乙303",
+      "warnings": [
+        "NO_EXPLICIT_WEEK_PARITY"
+      ]
+    },
+    {
+      "courseName": "工程制图",
+      "teacher": "周老师",
+      "building": "【实验楼】",
+      "classroom": "实验楼201",
+      "weekday": 3,
+      "startPeriod": 3,
+      "endPeriod": 4,
+      "periods": [
+        3,
+        4
+      ],
+      "teachingWeeks": [
+        1,
+        3,
+        5
+      ],
+      "weekType": "ODD",
+      "weekRanges": [
+        {
+          "startWeek": 1,
+          "endWeek": 5,
+          "weekType": "ODD"
+        }
+      ],
+      "rawWeekText": "1-5(单周)[3-4节]",
+      "rawText": "工程制图\n周老师\n1-5(单周)[3-4节]\n【实验楼】\n实验楼201",
+      "warnings": []
+    },
+    {
+      "courseName": "课表结构讨论",
+      "teacher": null,
+      "building": null,
+      "classroom": null,
+      "weekday": 3,
+      "startPeriod": 3,
+      "endPeriod": 4,
+      "periods": [
+        3,
+        4
+      ],
+      "teachingWeeks": [
+        2
+      ],
+      "weekType": "UNKNOWN",
+      "weekRanges": [
+        {
+          "startWeek": 2,
+          "endWeek": 2,
+          "weekType": "UNKNOWN"
+        }
+      ],
+      "rawWeekText": "2(周)[3-4节]",
+      "rawText": "课表结构讨论\n2(周)[3-4节]",
+      "warnings": [
+        "MISSING_TEACHER",
+        "MISSING_BUILDING",
+        "MISSING_CLASSROOM",
+        "NO_EXPLICIT_WEEK_PARITY"
+      ]
+    },
+    {
+      "courseName": "综合实训",
+      "teacher": "顾老师",
+      "building": "【实验楼】",
+      "classroom": "实验楼101",
+      "weekday": 4,
+      "startPeriod": 5,
+      "endPeriod": 8,
+      "periods": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "teachingWeeks": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "weekType": "EVEN",
+      "weekRanges": [
+        {
+          "startWeek": 2,
+          "endWeek": 8,
+          "weekType": "EVEN"
+        }
+      ],
+      "rawWeekText": "2-8(双周)[5-8节]",
+      "rawText": "综合实训\n顾老师\n2-8(双周)[5-8节]\n【实验楼】\n实验楼101",
+      "warnings": []
+    },
+    {
+      "courseName": "综合实训",
+      "teacher": "顾老师",
+      "building": "【实验楼】",
+      "classroom": "实验楼102",
+      "weekday": 4,
+      "startPeriod": 5,
+      "endPeriod": 8,
+      "periods": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "teachingWeeks": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "weekType": "EVEN",
+      "weekRanges": [
+        {
+          "startWeek": 2,
+          "endWeek": 8,
+          "weekType": "EVEN"
+        }
+      ],
+      "rawWeekText": "2-8(双周)[5-8节]",
+      "rawText": "综合实训\n顾老师\n2-8(双周)[5-8节]\n【实验楼】\n实验楼102",
+      "warnings": []
+    },
+    {
+      "courseName": "待核对选修",
+      "teacher": "董老师",
+      "building": "【教学楼甲】",
+      "classroom": "甲402",
+      "weekday": 5,
+      "startPeriod": 10,
+      "endPeriod": 12,
+      "periods": [
+        10,
+        12
+      ],
+      "teachingWeeks": [],
+      "weekType": "UNKNOWN",
+      "weekRanges": [],
+      "rawWeekText": "9-3(周)[10,12节]",
+      "rawText": "待核对选修\n董老师\n9-3(周)[10,12节]\n【教学楼甲】\n甲402",
+      "warnings": [
+        "WEEK_OUT_OF_RANGE_OR_REVERSED",
+        "DISJOINT_SECTIONS"
+      ]
+    }
+  ]
+}

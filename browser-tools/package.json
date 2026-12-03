@@ -1,0 +1,11 @@
+{
+  "name": "campus-schedule-offline-browser-tools",
+  "private": true,
+  "scripts": {
+    "build": "node build-offline.cjs",
+    "test": "node --test offline.test.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

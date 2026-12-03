@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{{CSP_HASH}}'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>离线课表转换</title>
+<style>
+  :root { color-scheme: light dark; font: 16px/1.6 system-ui, sans-serif; }
+  body { max-width: 42rem; margin: 3rem auto; padding: 0 1rem; }
+  main { overflow-wrap: anywhere; }
+  #courses { padding-left: 1.5rem; }
+  #courses li { margin: .75rem 0; white-space: pre-line; }
+  @media (max-width: 30rem) { body { margin: 1rem auto; } }
+  h1 { font-size: 1.65rem; }
+  label { display: block; font-weight: 600; }
+  input, button, textarea { font: inherit; max-width: 100%; }
+  button { display: block; margin-top: 1rem; padding: .5rem 1rem; }
+  textarea { box-sizing: border-box; width: 100%; min-height: 12rem; }
+</style>
+<main>
+  <h1>离线课表转换</h1>
+  <p>选择已保存的河海大学课表 HTML。文件只在本机解析，请核对预览后下载 JSON。</p>
+  <label for="file">课表 HTML 文件</label>
+  <input id="file" type="file" accept=".html,.htm,text/html">
+  <p id="status" role="status"></p>
+  <section id="result" hidden>
+    <h2>课程明细</h2>
+    <p>周次、教学楼或教室标为“待核对”时，请对照原课表补全后再确认导入。</p>
+    <ol id="courses"></ol>
+    <button id="save" type="button">下载 JSON</button>
+    <details id="fallback"><summary>没有下载文件？保存完整 JSON</summary>
+    <p>点“全选 JSON”，用系统菜单复制，粘贴到本机纯文本编辑器，以 UTF-8 保存为 campus.json。也可用电脑打开此页转换，再用 USB 传入手机。</p>
+    <label for="preview">JSON 预览</label>
+    <textarea id="preview" readonly></textarea>
+    <button id="select" type="button">全选 JSON</button></details>
+  </section>
+</main>
+<script>{{CODE}}</script>
+</html>
